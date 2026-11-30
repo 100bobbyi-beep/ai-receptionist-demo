@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yardline platform: the AI operating system for builders' merchants (live demonstration)</title>
+  <meta name="description" content="Yardline's Brain, eight specialist agents, Lead Intelligence and the Action Centre, running as real software in your browser on a fictional builders' merchant." />
+  <meta name="theme-color" content="#0f3d2e" />
+  <meta name="robots" content="index,follow" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230f3d2e'/><text x='16' y='22' font-family='Arial' font-weight='800' font-size='17' text-anchor='middle' fill='%23f2b632'>Y</text></svg>" />
+  <link rel="stylesheet" href="platform.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-strip" role="note" data-demo-label>DEMONSTRATION: Kingfield Builders Merchants is fictional. <span>Every business, person, figure and outcome in this platform is demonstration data, not a live merchant's records.</span></div>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Yardline platform home"><i aria-hidden="true">Y</i>Yardline <small>platform</small></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sections">Menu</button>
+      <nav class="sections" id="sections" aria-label="Sections">
+        <a href="#brain">Brain</a>
+        <a href="#agents">Agents</a>
+        <a href="#missions">Missions</a>
+        <a href="#intelligence">Intelligence</a>
+        <a href="#leads">Lead Intelligence</a>
+        <a href="#actions">Action Centre</a>
+        <a href="#results">Results</a>
+        <a href="#modules">Modules</a>
+        <a href="#map">Platform map</a>
+        <a href="#honesty">What's real</a>
+      </nav>
+      <a class="btn primary sm" href="app/#/app/today" data-open-platform>Open the platform</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap grid">
+        <div>
+          <span class="eyebrow">The AI operating system for builders' merchants</span>
+          <h1 id="hero-title">One Brain that understands the whole merchant, and a team of AI specialists that work for it.</h1>
+          <p class="lead">Yardline reads a merchant's calls, customers, quotations, orders, stock, suppliers and margins. It finds lost revenue and new trade customers, and it prepares the work for people to approve. Everything it says links to the record it came from.</p>
+          <div class="ctas">
+            <a class="btn gold" href="app/#/app/today" data-cta="today">Open Business Today</a>
+            <a class="btn light" href="app/#/app/ask?q=Where%20are%20we%20losing%20revenue%3F" data-cta="ask">Ask the Brain a question</a>
+            <a class="btn light" href="../lee/" data-cta="lee">Talk to Lee, the receptionist</a>
+          </div>
+          <p class="note">This is Yardline's real software running in your browser on a fictional merchant, Kingfield Builders Merchants (three branches in Essex). Nothing you do here contacts anyone, sends a message, places an order or changes a real merchant's data.</p>
+          <p class="loading-note">The first visit loads the platform's database into your browser (about 15 MB), which takes a few seconds.</p>
+        </div>
+        <aside class="os-card" aria-label="How Yardline works">
+          <h2>How it works</h2>
+          <ol class="os-flow">
+            <li><span class="n">1</span><div><b>Understands the business</b><span>Calls, enquiries, customers, invoices, quotations, stock, suppliers and branches in one model, each fact kept with its source.</span></div></li>
+            <li><span class="n">2</span><div><b>Specialists investigate</b><span>Eight agents look for lost revenue, margin leaks, stock risks and new customers.</span></div></li>
+            <li><span class="n">3</span><div><b>Prepares the work</b><span>Each recommendation comes with evidence, impact, confidence and how it will be measured.</span></div></li>
+            <li><span class="n">4</span><div><b>People approve</b><span>Approved actions are carried out as the person who approved them, then read back to check.</span></div></li>
+            <li><span class="n">5</span><div><b>Learns from verified results</b><span>Only outcomes that can be traced to a real reference count. Nothing is assumed.</span></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="block" id="brain" aria-labelledby="brain-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">1 · Yardline Brain</span>
+          <h2 id="brain-title">Ask the business a question. Get an answer with its evidence.</h2>
+          <p>The Brain plans each question, calls the merchant's own modules with the asker's permissions, works out the answer with fixed, auditable rules and checks every claim before showing it. Facts, estimates and recommendations are labelled. If it can't check something, it says so rather than guessing.</p>
+        </div>
+        <div class="split">
+          <div class="panel">
+            <h3>Try a question (opens the platform and asks it)</h3>
+            <ul class="ask-list" data-questions>
+              <li><a href="app/#/app/ask?q=Where%20are%20we%20losing%20revenue%3F">Where are we losing revenue?</a></li>
+              <li><a href="app/#/app/ask?q=Which%20customers%20have%20reduced%20their%20spending%3F">Which customers have reduced their spending?</a></li>
+              <li><a href="app/#/app/ask?q=Which%20quotations%20are%20likely%20to%20be%20lost%3F">Which quotations are likely to be lost?</a></li>
+              <li><a href="app/#/app/ask?q=Where%20are%20our%20weakest%20margins%3F">Where are our weakest margins?</a></li>
+              <li><a href="app/#/app/ask?q=What%20should%20we%20buy%20more%20of%3F">What should we buy more of?</a></li>
+              <li><a href="app/#/app/ask?q=Who%20should%20we%20contact%20first%3F">Who should we contact first?</a></li>
+              <li><a href="app/#/app/ask?q=Which%20branch%20is%20underperforming%3F">Which branch is underperforming?</a></li>
+            </ul>
+          </div>
+          <div class="cards" style="grid-template-columns: 1fr;">
+            <div class="card"><span class="tag live">Working in this demo</span><h3>Business Today</h3><p>A prioritised briefing across every area: customers buying less, quotations needing attention, stock risks, margin, new business, actions waiting for approval and the results of earlier actions.</p><div class="go"><a class="btn primary sm" href="app/#/app/today">Open Business Today</a></div></div>
+            <div class="card"><span class="tag live">Working in this demo</span><h3>Business Memory</h3><p>What Yardline holds about the business, where each part came from, how recent it is and how long it's kept, all scoped to what the viewer may see.</p><div class="go"><a class="btn ghost sm" href="app/#/app/business-memory">Open Business Memory</a></div></div>
+            <div class="card"><span class="tag live">Working in this demo</span><h3>Opportunities</h3><p>Everything the agents found, ranked, each with what, why, evidence, impact, confidence, recommendation and how the result will be measured.</p><div class="go"><a class="btn ghost sm" href="app/#/app/opportunities">Open Opportunities</a></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="agents" aria-labelledby="agents-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">2 · Specialist AI workforce</span>
+          <h2 id="agents-title">Eight agents, each responsible for one part of the business.</h2>
+          <p>Each agent has its own tools, the kinds of action it may prepare, and the measures it's judged on. Run one and watch each check it makes. Agents can run when asked, on a schedule, or after a call or new enquiry. They always act with a named team member's permissions, and they only prepare work for people to approve.</p>
+        </div>
+        <div class="agents" data-agents>
+          <article class="agent"><div class="ic" aria-hidden="true">G</div><h3>Growth</h3><p>New trade customers in each branch's trading area: qualified prospects nobody is working, and construction projects naming real businesses.</p><div class="k">Measured by: prospects handed to sales, prospects reaching a quotation, customers won</div></article>
+          <article class="agent"><div class="ic" aria-hidden="true">S</div><h3>Sales</h3><p>Quotations at risk of being lost, follow-ups due, enquiries left without an outcome, and what's being lost and why.</p><div class="k">Measured by: quotation conversion, at-risk quotes followed up</div></article>
+          <article class="agent"><div class="ic" aria-hidden="true">P</div><h3>Profit &amp; finance</h3><p>Products whose margin is slipping, accounts buying below their price list, supplier increases and lost quotations without a reason.</p><div class="k">Measured by: margin on reviewed products</div></article>
+          <article class="agent"><div class="ic" aria-hidden="true">St</div><h3>Stock</h3><p>Products about to run out, with a suggested quantity from demand and lead time, and slow-moving stock tying up cash.</p><div class="k">Measured by: stock-out risks resolved in time</div></article>
+          <article class="agent"><div class="ic" aria-hidden="true">Pu</div><h3>Purchasing &amp; suppliers</h3><p>The same product bought cheaper from another supplier, suppliers getting dearer, and overdue purchase orders.</p><div class="k">Measured by: purchase price on reviewed products</div></article>
+          <article class="agent"><div class="ic" aria-hidden="true">O</div><h3>Operations</h3><p>What's waiting for a person across enquiries, quotations, orders, deliveries, returns and repairs, and actions nobody owns.</p><div class="k">Measured by: waiting items cleared</div></article>
+          <article class="agent"><div class="ic" aria-hidden="true">C</div><h3>Customer</h3><p>Accounts buying less or gone quiet, categories they stopped buying, and what customers like them usually buy.</p><div class="k">Measured by: accounts reordering, verified in invoices</div></article>
+          <article class="agent"><div class="ic" aria-hidden="true">Sg</div><h3>Strategy</h3><p>Branches trailing the rest of the business, and situations where several specialists point at the same customer, product or business.</p><div class="k">Measured by: cross-department situations resolved</div></article>
+        </div>
+        <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px;">
+          <a class="btn primary" href="app/#/app/agents" data-cta="agents">Run an agent: status, schedules and history</a>
+          <a class="btn ghost" href="app/#/app/performance">See each agent's performance</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="missions" aria-labelledby="missions-title">
+      <div class="wrap split">
+        <div class="sec-head" style="margin-bottom: 0;">
+          <span class="eyebrow">3 · Multi-agent missions</span>
+          <h2 id="missions-title">Give the Brain an objective. It puts the right specialists on it together.</h2>
+          <p>A mission sends one objective to every relevant agent. Yardline combines what they find: where several agents point at the same product, customer or business, that becomes one situation. Conflicting advice is flagged, for example "reorder this" while "its supplier is getting dearer". Recommendations with weak evidence are held back. The actions they prepare wait in the Action Centre.</p>
+          <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px;">
+            <a class="btn primary" href="app/#/app/ask?q=How%20can%20we%20grow%20sales%20this%20month%3F" data-cta="mission">Start a mission: "How can we grow sales this month?"</a>
+          </div>
+          <p class="loading-note">On the answer, choose <b>Prepare actions (all relevant agents)</b>.</p>
+        </div>
+        <div class="panel">
+          <h3>What a mission does</h3>
+          <ul class="checks">
+            <li>Plans the objective and picks the agents (for growing sales: Growth, Sales, Customer and Strategy).</li>
+            <li>Runs each agent with the person's own access. Every check is recorded with its timing.</li>
+            <li>Joins findings about the same subject into cross-department situations.</li>
+            <li>Flags contradictions to resolve before acting.</li>
+            <li>Holds back weakly evidenced recommendations instead of acting on them.</li>
+            <li>Prepares actions for approval. Nothing is done until a person agrees.</li>
+          </ul>
+          <p class="loading-note">Two missions have already been run in this demonstration. You'll find them under Performance &amp; results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="intelligence" aria-labelledby="intel-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Business intelligence</span>
+          <h2 id="intel-title">Where the money is being won and lost, account by account and product by product.</h2>
+          <p>The intelligence the Brain and its agents work from. Each account is compared with its own history, each product's margin is tracked against its cost and selling price, and each quotation is followed to a decision. Every finding is worked out from the fictional merchant's 13 months of trading and labelled "Fictional figures".</p>
+        </div>
+        <div class="cards" data-intelligence>
+          <div class="card"><span class="tag demo">Fictional figures</span><h3>Account intelligence</h3><p>Every trade account's health: buying less, gone quiet, growing, seasonal, project buyers. For example, Hughes Brickwork is buying 80% less than expected.</p><div class="go"><a class="btn primary sm" href="app/#/app/intelligence/accounts">Trade accounts</a></div></div>
+          <div class="card"><span class="tag demo">Fictional figures</span><h3>Customer 360</h3><p>One account in full: its buying pattern, what it stopped buying, what customers like it also buy, open quotations, calls and the next best action.</p><div class="go"><a class="btn primary sm" href="app/#/app/intelligence/accounts/KB-1002">Hughes Brickwork</a><a class="btn ghost sm" href="app/#/app/intelligence/accounts/KB-1005">Walsh Construction</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Revenue opportunities</h3><p>Revenue at risk and recovered (only with the merchant's own reference), sales priorities, and cross-selling, such as plasterboard buyers who never buy fixings.</p><div class="go"><a class="btn ghost sm" href="app/#/app/recovery">Revenue recovery</a><a class="btn ghost sm" href="app/#/app/intelligence/priorities">Sales priorities</a><a class="btn ghost sm" href="app/#/app/intelligence/crosssell">Cross-selling</a></div></div>
+          <div class="card"><span class="tag demo">Fictional figures</span><h3>Quotation and margin intelligence</h3><p>Which quotations are converting and which are at risk, the reasons quotes are lost, and products whose margin is slipping, with the cause.</p><div class="go"><a class="btn ghost sm" href="app/#/app/intelligence/quotes">Quotations</a><a class="btn ghost sm" href="app/#/app/quotes/win-loss">Win/loss</a><a class="btn ghost sm" href="app/#/app/intelligence/margin">Margin</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Stock and purchasing intelligence</h3><p>Products about to run out, with a suggested quantity, slow stock, overdue purchase orders, and the same product bought cheaper elsewhere.</p><div class="go"><a class="btn ghost sm" href="app/#/app/stock">Stock &amp; purchasing</a><a class="btn ghost sm" href="app/#/app/ask?q=What%20should%20we%20buy%20more%20of%3F">Ask what to buy more of</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Branch performance</h3><p>Each branch's sales, margin and buying accounts compared with the whole business, over the last 90 days against the 90 before. The Strategy agent picks up branches that are trailing.</p><div class="go"><a class="btn ghost sm" href="app/#/app/ask?q=Which%20branch%20is%20underperforming%3F">Ask which branch is underperforming</a><a class="btn ghost sm" href="app/#/app/intelligence">Revenue intelligence</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="leads" aria-labelledby="leads-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">4 · Lead Intelligence</span>
+          <h2 id="leads-title">Finds new trade customers, explains why they matter, and follows them all the way to an order.</h2>
+          <p>Lead Intelligence brings together public sources and the merchant's own lists. It removes duplicates, checks each business, matches it to the branch whose trading area it's in, and scores it with every point explained. Then it tracks each one through the merchant's own pipeline, enquiries, quotations and orders, so the merchant can see which sources actually produce customers. It never contacts anyone: it prepares, and the merchant's team acts.</p>
+        </div>
+        <ol class="journey" data-journey>
+          <li><b>Discovery</b><span>Public notices and the merchant's own lists, each fact with its source and date</span></li>
+          <li><b>Research</b><span>A profile that keeps facts apart from inferences</span></li>
+          <li><b>Verification</b><span>Company register check and a check of the business's own website, both built</span></li>
+          <li><b>Qualification</b><span>Tiers from raw to contactable, with the reason it stops</span></li>
+          <li><b>Branch matching</b><span>The branch whose trading area the business is in</span></li>
+          <li><b>Scoring</b><span>A transparent score: every point and why</span></li>
+          <li><b>Buying signals</b><span>Construction projects naming the business, new companies, recent activity</span></li>
+          <li><b>Pipeline</b><span>Accepted, assigned, handed to sales (CRM account and task), contacted</span></li>
+          <li><b>Enquiry</b><span>Matched through the business's number or CRM account</span></li>
+          <li><b>Quotation</b><span>Linked from Quotations</span></li>
+          <li><b>Won or lost</b><span>Won only with an order in the merchant's own system</span></li>
+          <li><b>Performance by source</b><span>Conversion and cost per qualified prospect, by source</span></li>
+        </ol>
+        <div class="cards" style="margin-top: 22px;">
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Trade prospects</h3><p>Search and filter fictional trade businesses. Open a profile to see its evidence, score reasons, contact rules and its journey stage by stage.</p><div class="go"><a class="btn primary sm" href="app/#/app/leads/prospects" data-cta="prospects">Explore prospects</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Lead workspace and results</h3><p>The funnel stage by stage (never added together), by source, trade and branch: Oakfield Builders went from discovery to an order; Castle Brickwork said no.</p><div class="go"><a class="btn ghost sm" href="app/#/app/leads">Overview</a><a class="btn ghost sm" href="app/#/app/leads/results">Results</a></div></div>
+          <div class="card"><span class="tag demo">Synthetic market</span><h3>Market intelligence</h3><p>Construction projects and contract awards turned into scored opportunities. In this demo they come from Yardline's market simulator and are labelled synthetic. Real public sources need the owner's approval.</p><div class="go"><a class="btn ghost sm" href="app/#/app/leads/market?data=synthetic">Synthetic market</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="actions" aria-labelledby="actions-title">
+      <div class="wrap split">
+        <div>
+          <div class="sec-head">
+            <span class="eyebrow">5 · Action Centre</span>
+            <h2 id="actions-title">Nothing happens until a person says so, and nothing counts as done until it's checked.</h2>
+            <p>Agents prepare actions. People approve or reject them. Approved work is carried out as the approver through the same module a person would use, then read back. A failure is shown, and a retry checks first that the work wasn't already done. Drafts are never sent. Every decision is recorded.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a class="btn primary" href="app/#/app/action-centre" data-cta="action-centre">Approve or reject a prepared action</a>
+            <a class="btn ghost" href="app/#/app/business-memory#autonomy">Autonomy settings</a>
+          </div>
+          <p class="loading-note">Already in this demo: actions prepared by two missions, one approved (carried out and verified) and one rejected with its reason.</p>
+        </div>
+        <div class="panel">
+          <h3>Autonomy levels</h3>
+          <ol class="levels" data-levels>
+            <li class="on"><span class="lv">0</span><div><b>Observe</b><span>Reads and reports.</span></div></li>
+            <li class="on"><span class="lv">1</span><div><b>Recommend</b><span>Suggests, with evidence.</span></div></li>
+            <li class="on"><span class="lv">2</span><div><b>Prepare for approval</b><span>The default for every action.</span></div></li>
+            <li class="on"><span class="lv">3</span><div><b>Pre-authorised, low-risk</b><span>Owner-only, internal tasks that can be undone, with a daily limit. Off by default.</span></div></li>
+            <li class="off"><span class="lv">4</span><div><b>Broader autonomy</b><span>Not enabled.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">6 · Performance &amp; results</span>
+          <h2 id="results-title">Measured results only.</h2>
+          <p>Prospects, sales opportunities, enquiries, quotations, conversion, agent performance and action results come from records. Revenue counts only with the merchant's own reference. Anything that can't be measured yet says "Not measured yet" rather than showing an estimate. In this public demonstration, money values on the Brain pages are hidden.</p>
+        </div>
+        <div class="cards">
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Performance &amp; results</h3><p>Measured KPIs, each agent's performance and acceptance, missions run, and the lead funnel by source with conversion rates.</p><div class="go"><a class="btn primary sm" href="app/#/app/performance" data-cta="performance">Open Performance &amp; results</a></div></div>
+          <div class="card"><span class="tag demo">Fictional figures</span><h3>Trade-account intelligence and margin</h3><p>Thirteen months of fictional trading. Hughes Brickwork is buying less, Walsh Construction has gone quiet, and standard plasterboard's margin slipped. Every figure is labelled fictional.</p><div class="go"><a class="btn ghost sm" href="app/#/app/intelligence/accounts">Trade accounts</a><a class="btn ghost sm" href="app/#/app/intelligence/margin">Margin</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Revenue recovery and pilot scorecard</h3><p>Revenue at risk, with what was recovered (only with a reference), and baseline and pilot windows reconciled against the fictional system's totals.</p><div class="go"><a class="btn ghost sm" href="app/#/app/recovery">Revenue recovery</a><a class="btn ghost sm" href="app/#/app/pilot">Pilot scorecard</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="modules" aria-labelledby="modules-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">7 · The rest of the merchant platform</span>
+          <h2 id="modules-title">Everything the Brain works across, in the same system.</h2>
+          <p>Each module below is in the demonstration. Some start empty: create a record and see what happens. The <a href="app/#/app/guide">feature guide</a> lists every feature, says where to find it, and labels what's live, fictional or needs a merchant's own systems.</p>
+        </div>
+        <div class="cards" data-modules>
+          <div class="card"><h3>AI receptionist (Lee)</h3><p>Calls answered, materials and quantities taken down, enquiries written up and routed. Type a call to Lee in the demo.</p><div class="go"><a class="btn ghost sm" href="app/#/app/lee">Calls &amp; enquiries</a><a class="btn ghost sm" href="../lee/">Talk to Lee</a></div></div>
+          <div class="card"><h3>Trade sales agent</h3><p>A customer describes a job; the agent works out the materials, builds a basket and prepares an order. The ERP is simulated.</p><div class="go"><a class="btn ghost sm" href="app/#/app/sales-agent/website">Website chat</a><a class="btn ghost sm" href="app/#/app/counter">Trade counter</a></div></div>
+          <div class="card"><h3>Projects &amp; quotations</h3><p>Materials lists from a project, draft quotations with checks and follow-ups. Prices aren't shown in the public demo.</p><div class="go"><a class="btn ghost sm" href="app/#/app/projects">Projects</a><a class="btn ghost sm" href="app/#/app/quotes">Quotations</a></div></div>
+          <div class="card"><h3>Product intelligence &amp; advisor</h3><p>Technical facts, codes, compatible products and a product advisor whose every claim cites its source.</p><div class="go"><a class="btn ghost sm" href="app/#/app/products">Product finder</a><a class="btn ghost sm" href="app/#/app/product-advisor">Advisor</a></div></div>
+          <div class="card"><h3>Stock &amp; purchasing</h3><p>Stock-out risks with suggested quantities, slow stock, overdue purchase orders, and purchase orders from recommendations.</p><div class="go"><a class="btn ghost sm" href="app/#/app/stock">Stock</a><a class="btn ghost sm" href="app/#/app/purchasing">Purchase orders</a></div></div>
+          <div class="card"><h3>Customers &amp; CRM</h3><p>Customer 360, pipeline, accounts and tasks: including the accounts and tasks Lead Intelligence and the Action Centre created.</p><div class="go"><a class="btn ghost sm" href="app/#/app/crm">Pipeline</a><a class="btn ghost sm" href="app/#/app/crm/tasks">Tasks</a></div></div>
+          <div class="card"><h3>Deliveries, returns, repairs</h3><p>Delivery problems, returns and supplier claims (credits always approved), and repairs and maintenance with spend approval.</p><div class="go"><a class="btn ghost sm" href="app/#/app/deliveries">Deliveries</a><a class="btn ghost sm" href="app/#/app/returns">Returns</a><a class="btn ghost sm" href="app/#/app/maintenance">Repairs</a></div></div>
+          <div class="card"><h3>Operations centre</h3><p>One queue of what needs doing across every module, and how ready the merchant's data is for each feature.</p><div class="go"><a class="btn ghost sm" href="app/#/app/operations">What needs doing</a><a class="btn ghost sm" href="app/#/app/data-readiness">Data readiness</a></div></div>
+          <div class="card"><h3>Catalogue onboarding &amp; supplier feeds</h3><p>Import a catalogue, review what changed, approve it, and read supplier feeds without overwriting the merchant's own values.</p><div class="go"><a class="btn ghost sm" href="app/#/app/catalogue-onboarding">Catalogue</a><a class="btn ghost sm" href="app/#/app/supplier-feeds">Supplier feeds</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="map" aria-labelledby="map-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Platform map</span>
+          <h2 id="map-title">Go straight to any part of the platform.</h2>
+        </div>
+        <div class="cards" data-platform-map>
+          <div class="card"><h3>Brain</h3><p><a href="app/#/app/today">Business Today</a> · <a href="app/#/app/ask">Ask Yardline</a> · <a href="app/#/app/opportunities">Opportunities</a> · <a href="app/#/app/business-memory">Business memory</a></p></div>
+          <div class="card"><h3>Agents and actions</h3><p><a href="app/#/app/agents">Agents and schedules</a> · <a href="app/#/app/ask?q=How%20can%20we%20grow%20sales%20this%20month%3F">Start a mission</a> · <a href="app/#/app/action-centre">Action Centre</a> · <a href="app/#/app/business-memory#autonomy">Autonomy</a> · <a href="app/#/app/performance">Performance &amp; results</a></p></div>
+          <div class="card"><h3>Lead and market intelligence</h3><p><a href="app/#/app/leads">Overview</a> · <a href="app/#/app/leads/prospects">Trade prospects</a> · <a href="app/#/app/leads/market?data=synthetic">Market intelligence</a> · <a href="app/#/app/leads/growth">Growth centre</a> · <a href="app/#/app/leads/opportunities">Projects</a> · <a href="app/#/app/leads/results">Results by source</a></p></div>
+          <div class="card"><h3>Business intelligence</h3><p><a href="app/#/app/intelligence">Revenue intelligence</a> · <a href="app/#/app/intelligence/accounts">Trade accounts</a> · <a href="app/#/app/intelligence/accounts/KB-1002">Customer 360</a> · <a href="app/#/app/intelligence/margin">Margin</a> · <a href="app/#/app/intelligence/quotes">Quotations</a> · <a href="app/#/app/recovery">Revenue recovery</a> · <a href="app/#/app/stock">Stock &amp; purchasing</a></p></div>
+          <div class="card"><h3>Receptionist and sales</h3><p><a href="app/#/app/lee">Lee's day</a> · <a href="app/#/app/enquiries">Enquiries</a> · <a href="app/#/app/sales-agent/website">Trade sales agent</a> · <a href="app/#/app/quotes">Quotations</a> · <a href="app/#/app/crm">CRM pipeline</a> · <a href="app/#/app/customers">Customers</a></p></div>
+          <div class="card"><h3>Operations</h3><p><a href="app/#/app/operations">What needs doing</a> · <a href="app/#/app/purchasing">Purchase orders</a> · <a href="app/#/app/deliveries">Deliveries</a> · <a href="app/#/app/returns">Returns</a> · <a href="app/#/app/maintenance">Repairs</a> · <a href="app/#/app/data-readiness">Data readiness</a> · <a href="app/#/app/guide">Feature guide</a></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="honesty" aria-labelledby="honesty-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">What's real in this demonstration</span>
+          <h2 id="honesty-title">Real software, fictional merchant, nothing connected to the outside world.</h2>
+          <p>The platform runs Yardline's actual server code and database in your browser. Here is exactly what that means.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="honest" data-honesty>
+            <thead><tr><th scope="col">Part</th><th scope="col">In this demonstration</th><th scope="col">In production</th></tr></thead>
+            <tbody>
+              <tr><td>The Brain, agents, missions, Action Centre, Lead Intelligence, all modules</td><td><span class="tag live">Real code</span> running in your browser on a fictional merchant's database. Your changes stay in this browser.</td><td>The same code on a hosted server with PostgreSQL, run per merchant with each merchant's data kept separate.</td></tr>
+              <tr><td>Data</td><td><span class="tag demo">Fictional</span> Kingfield Builders Merchants, its customers, prospects, invoices and figures are invented. The construction market is labelled synthetic.</td><td>The merchant's own records, under a data-sharing agreement.</td></tr>
+              <tr><td>Agent schedules and event triggers</td><td><span class="tag demo">Shown, don't fire</span> You can set them, but they run only on a server.</td><td>Run every minute in the server process, as a named team member.</td></tr>
+              <tr><td>AI wording</td><td><span class="tag needs">Off</span> Answers are worked out by fixed rules. No AI provider is called.</td><td>Optional, and needs an approved provider and key. Every sentence is checked against the cited facts.</td></tr>
+              <tr><td>Companies House and website checks</td><td><span class="tag needs">Not connected</span> They're built and tested, but not called from the demo.</td><td>Need the owner's approval for network collection and a Companies House key.</td></tr>
+              <tr><td>ERP, messages and phone calls</td><td><span class="tag demo">Simulated</span> The ERP is simulated, messages are recorded as "not sent (demo)", and Lee answers typed calls.</td><td>Connected to the merchant's own systems, WhatsApp and email, and a phone number.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div>
+          <h2 id="cta-title">See it working on a merchant like yours.</h2>
+          <p>Open the platform, ask the Brain a question, run an agent, follow a prospect to an order, and approve the work it prepares.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn gold" href="app/#/app/today">Open the platform</a>
+          <a class="btn light" href="app/#/app/guide">Feature guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Yardline. Demonstration only: Kingfield Builders Merchants and all its data are fictional.</span>
+      <nav aria-label="Elsewhere">
+        <a href="../">Yardline home</a>
+        <a href="../lee/">Talk to Lee</a>
+        <a href="../dashboard/">Receptionist dashboard demo</a>
+        <a href="app/#/app/guide">Feature guide</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var b = document.querySelector(".menu-toggle"), n = document.getElementById("sections");
+      if (!b || !n) return;
+      b.addEventListener("click", function () { var o = n.classList.toggle("open"); b.setAttribute("aria-expanded", o ? "true" : "false"); });
+      n.addEventListener("click", function (e) { if (e.target.tagName === "A") { n.classList.remove("open"); b.setAttribute("aria-expanded", "false"); } });
+    })();
+  </script>
+</body>
+</html>
