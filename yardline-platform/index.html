@@ -18,16 +18,16 @@
       <a class="brand" href="./" aria-label="Yardline platform home"><i aria-hidden="true">Y</i>Yardline <small>platform</small></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sections">Menu</button>
       <nav class="sections" id="sections" aria-label="Sections">
+        <a href="#products">Two products</a>
         <a href="#brain">Brain</a>
         <a href="#agents">Agents</a>
-        <a href="#missions">Missions</a>
+        <a href="#briefing">Daily briefing</a>
         <a href="#intelligence">Intelligence</a>
         <a href="#leads">Lead Intelligence</a>
         <a href="#actions">Action Centre</a>
-        <a href="#results">Results</a>
         <a href="#modules">Modules</a>
-        <a href="#map">Platform map</a>
-        <a href="#honesty">What's real</a>
+        <a href="#foundations">Foundations</a>
+        <a href="#status">Status</a>
       </nav>
       <a class="btn primary sm" href="app/#/app/today" data-open-platform>Open the platform</a>
     </div>
@@ -61,7 +61,21 @@
       </div>
     </section>
 
-    <section class="block" id="brain" aria-labelledby="brain-title">
+    <section class="block" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Two products from one company</span>
+          <h2 id="products-title">Lee answers the phone. The Yardline platform runs the rest of the business.</h2>
+          <p>They are separate products. A merchant can take Lee on his own, the platform on its own, or both. When both are used, Lee's calls and enquiries become records the platform can work with. Lee doesn't depend on the platform, and the platform's AI usage limits don't apply to him.</p>
+        </div>
+        <div class="cards two" data-products>
+          <div class="card"><span class="tag live">Working demonstration</span><h3>Lee, the AI receptionist</h3><p>Answers a merchant's phone calls, works out whether the caller is a customer, supplier, delivery driver or spam, takes an accurate message (materials, quantities, delivery details) and passes it to the right person. Speaks English and Punjabi in the voice demonstration. Yardline's first product.</p><div class="go"><a class="btn primary sm" href="../lee/">Talk to Lee</a><a class="btn ghost sm" href="../dashboard/">Receptionist dashboard</a></div></div>
+          <div class="card"><span class="tag live">Working demonstration</span><h3>The Yardline platform</h3><p>An operating system for the whole merchant: a Brain that reads customers, quotations, orders, stock, suppliers and margins, specialist agents that find lost revenue and new customers, and an Action Centre where people approve every piece of work. Shown here on a fictional merchant.</p><div class="go"><a class="btn primary sm" href="app/#/app/today">Open the platform</a><a class="btn ghost sm" href="#status">What's finished and what isn't</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="brain" aria-labelledby="brain-title">
       <div class="wrap">
         <div class="sec-head">
           <span class="eyebrow">1 · Yardline Brain</span>
@@ -90,7 +104,7 @@
       </div>
     </section>
 
-    <section class="block alt" id="agents" aria-labelledby="agents-title">
+    <section class="block" id="agents" aria-labelledby="agents-title">
       <div class="wrap">
         <div class="sec-head">
           <span class="eyebrow">2 · Specialist AI workforce</span>
@@ -114,7 +128,7 @@
       </div>
     </section>
 
-    <section class="block" id="missions" aria-labelledby="missions-title">
+    <section class="block alt" id="missions" aria-labelledby="missions-title">
       <div class="wrap split">
         <div class="sec-head" style="margin-bottom: 0;">
           <span class="eyebrow">3 · Multi-agent missions</span>
@@ -136,6 +150,24 @@
             <li>Prepares actions for approval. Nothing is done until a person agrees.</li>
           </ul>
           <p class="loading-note">Two missions have already been run in this demonstration. You'll find them under Performance &amp; results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="briefing" aria-labelledby="briefing-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Every morning</span>
+          <h2 id="briefing-title">One briefing across every department, with the findings that belong together joined up.</h2>
+          <p>Yardline looks through the merchant's records and puts what needs attention in one place: lost sales, revenue, profit, stock, suppliers and customers. When different departments have found something about the same product or supplier, it becomes one investigation with the order to deal with it in, for example "the supplier put the price up, demand is rising and stock is short: settle the price before you reorder". Findings that haven't changed aren't repeated every day.</p>
+        </div>
+        <div class="cards" data-briefing-cards>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Today's briefing</h3><p>The top actions first, then each department's list, each finding with its evidence, how sure Yardline is, and the next step. Money figures say whether they're measured or estimated (hidden in this public demonstration).</p><div class="go"><a class="btn primary sm" href="app/#/app/today" data-cta="briefing">Open the briefing</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Profit protection</h3><p>Cost rises the selling price hasn't followed, sales below cost, sales below the merchant's usual price, and quotations invoiced at a different price.</p><div class="go"><a class="btn ghost sm" href="app/#/app/ask?q=Are%20we%20undercharging%20any%20customers%3F">Ask: are we undercharging?</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Customer opportunities</h3><p>One opportunity per customer, combining how they buy against their own history, open quotations, products they stopped buying and what similar customers buy.</p><div class="go"><a class="btn ghost sm" href="app/#/app/opportunities">Opportunities</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Product demand and forecast</h3><p>Which products are selling more or less than last year, the season ahead, and an eight-week forecast checked against what actually sold. Products whose stock doesn't match the forecast are flagged.</p><div class="go"><a class="btn ghost sm" href="app/#/app/ask?q=Which%20products%20are%20selling%20more%20than%20last%20year%3F">Ask what's selling more</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Plans and reviews</h3><p>Ask for a plan ("how do we grow gross profit this month?") and Yardline puts the agents' findings into one plan, with conflicts flagged. A daily review prepares a plan for people to approve; it never acts on its own.</p><div class="go"><a class="btn ghost sm" href="app/#/app/plans">Plans</a></div></div>
+          <div class="card"><span class="tag live">Working in this demo</span><h3>Suppliers</h3><p>Supplier price increases and whether the selling price followed, deliveries arriving late, overdue purchase orders, and where most purchasing depends on one supplier.</p><div class="go"><a class="btn ghost sm" href="app/#/app/ask?q=Find%20suppliers%20offering%20better%20purchasing%20opportunities.">Ask about suppliers</a></div></div>
         </div>
       </div>
     </section>
@@ -237,8 +269,9 @@
           <p>Each module below is in the demonstration. Some start empty: create a record and see what happens. The <a href="app/#/app/guide">feature guide</a> lists every feature, says where to find it, and labels what's live, fictional or needs a merchant's own systems.</p>
         </div>
         <div class="cards" data-modules>
-          <div class="card"><h3>AI receptionist (Lee)</h3><p>Calls answered, materials and quantities taken down, enquiries written up and routed. Type a call to Lee in the demo.</p><div class="go"><a class="btn ghost sm" href="app/#/app/lee">Calls &amp; enquiries</a><a class="btn ghost sm" href="../lee/">Talk to Lee</a></div></div>
-          <div class="card"><h3>Trade sales agent</h3><p>A customer describes a job; the agent works out the materials, builds a basket and prepares an order. The ERP is simulated.</p><div class="go"><a class="btn ghost sm" href="app/#/app/sales-agent/website">Website chat</a><a class="btn ghost sm" href="app/#/app/counter">Trade counter</a></div></div>
+          <div class="card"><h3>AI receptionist (Lee)</h3><p>A separate product that also works with the platform: calls answered, materials and quantities taken down, enquiries written up and routed. Type a call to Lee in the demo.</p><div class="go"><a class="btn ghost sm" href="app/#/app/lee">Calls &amp; enquiries</a><a class="btn ghost sm" href="../lee/">Talk to Lee</a></div></div>
+          <div class="card"><h3>Trade sales agent</h3><p>A customer describes a job; the agent works out the materials, builds a basket and prepares an order. The ERP is simulated. The trade counter locks this browser into counter mode, as it would a real counter tablet: leave it with "Staff: exit counter mode" and the demo password shown there.</p><div class="go"><a class="btn ghost sm" href="app/#/app/sales-agent/website">Website chat</a><a class="btn ghost sm" href="app/#/app/counter" title="Locks this browser into counter mode, as on a real counter tablet">Trade counter</a></div></div>
+          <div class="card"><h3>Job estimating</h3><p>Fixed, checkable calculations, never guessed by AI: stud walls, block and brick walls, patios, loft insulation, floors, drainage, roofs, driveways, fencing, decking, plasterboarding, lawns, and water or heating pipe runs. The sales agent asks for any missing measurement. Photos and sketches can't be read yet.</p><div class="go"><a class="btn ghost sm" href="app/#/app/sales-agent/website">Try a job in the sales agent</a><a class="btn ghost sm" href="app/#/app/projects">Projects</a></div></div>
           <div class="card"><h3>Projects &amp; quotations</h3><p>Materials lists from a project, draft quotations with checks and follow-ups. Prices aren't shown in the public demo.</p><div class="go"><a class="btn ghost sm" href="app/#/app/projects">Projects</a><a class="btn ghost sm" href="app/#/app/quotes">Quotations</a></div></div>
           <div class="card"><h3>Product intelligence &amp; advisor</h3><p>Technical facts, codes, compatible products and a product advisor whose every claim cites its source.</p><div class="go"><a class="btn ghost sm" href="app/#/app/products">Product finder</a><a class="btn ghost sm" href="app/#/app/product-advisor">Advisor</a></div></div>
           <div class="card"><h3>Stock &amp; purchasing</h3><p>Stock-out risks with suggested quantities, slow stock, overdue purchase orders, and purchase orders from recommendations.</p><div class="go"><a class="btn ghost sm" href="app/#/app/stock">Stock</a><a class="btn ghost sm" href="app/#/app/purchasing">Purchase orders</a></div></div>
@@ -250,7 +283,25 @@
       </div>
     </section>
 
-    <section class="block" id="map" aria-labelledby="map-title">
+    <section class="block" id="foundations" aria-labelledby="foundations-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Built to be a real product</span>
+          <h2 id="foundations-title">The parts a merchant never sees, but a business has to be able to trust.</h2>
+          <p>Each status below is exact. "Implemented and tested" means the code exists and its automated tests pass on test data; it doesn't mean a merchant is using it yet.</p>
+        </div>
+        <div class="cards" data-foundations>
+          <div class="card"><span class="tag built">Implemented and tested</span><h3>Keeping every merchant's data separate</h3><p>The database itself stops one merchant's staff seeing another merchant's records, and branch staff can be limited to their branches. Every route has been tested with another merchant's ids. Two-step sign-in, a record of signed-in devices, security monitoring and an audit log of every approval and change.</p></div>
+          <div class="card"><span class="tag built">Implemented and tested</span><h3>Merchant sign-up and set-up</h3><p>Sign-up with recorded acceptance of the terms and data agreement, a setup report, branches, people and permissions, and bulk imports of the merchant's own files with a preview before anything changes. A check of the business on the Companies House register is built but not switched on.</p><div class="go"><a class="btn ghost sm" href="app/#/app/installation">Installation health</a><a class="btn ghost sm" href="app/#/app/setup-merchant">Branches &amp; data</a></div></div>
+          <div class="card"><span class="tag needs">Needs approval and accounts</span><h3>Subscriptions and billing</h3><p>Monthly or annual subscriptions per module, a trial, a grace period when a payment fails, suspension that keeps the merchant's data, and reactivation. Tested only against a simulated payment provider: no payment account is connected and no money can be taken.</p></div>
+          <div class="card"><span class="tag demo">Simulated in this demo</span><h3>Connecting the merchant's systems</h3><p>An integration hub with checks before anything is written, retries, and reconciliation. Spreadsheet and file imports work today. A Sage 200 connector is built from Sage's documentation and tested against a copy of its interface only. Other merchant systems need the vendor's access. No real system is connected.</p><div class="go"><a class="btn ghost sm" href="app/#/app/integrations">Integration hub (simulated)</a></div></div>
+          <div class="card"><span class="tag built">Implemented and tested</span><h3>Backups and reliability</h3><p>Encrypted backups restored and compared, background work shared safely between servers, and a load test of 1,000 simulated people with no merchant seeing another's data. All of this on a development computer with test data, not yet on a hosted server.</p></div>
+          <div class="card"><span class="tag needs">Needs approval</span><h3>AI wording</h3><p>Answers are worked out by fixed rules, so they can be checked. Optional AI wording is built, with every sentence checked against the facts it cites, but it is switched off: it needs an approved provider and usage limits per merchant are in place.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="map" aria-labelledby="map-title">
       <div class="wrap">
         <div class="sec-head">
           <span class="eyebrow">Platform map</span>
@@ -267,7 +318,7 @@
       </div>
     </section>
 
-    <section class="block alt" id="honesty" aria-labelledby="honesty-title">
+    <section class="block" id="honesty" aria-labelledby="honesty-title">
       <div class="wrap">
         <div class="sec-head">
           <span class="eyebrow">What's real in this demonstration</span>
@@ -275,17 +326,49 @@
           <p>The platform runs Yardline's actual server code and database in your browser. Here is exactly what that means.</p>
         </div>
         <div class="table-wrap">
-          <table class="honest" data-honesty>
+          <table class="honest stack" data-honesty>
             <thead><tr><th scope="col">Part</th><th scope="col">In this demonstration</th><th scope="col">In production</th></tr></thead>
             <tbody>
-              <tr><td>The Brain, agents, missions, Action Centre, Lead Intelligence, all modules</td><td><span class="tag live">Real code</span> running in your browser on a fictional merchant's database. Your changes stay in this browser.</td><td>The same code on a hosted server with PostgreSQL, run per merchant with each merchant's data kept separate.</td></tr>
-              <tr><td>Data</td><td><span class="tag demo">Fictional</span> Kingfield Builders Merchants, its customers, prospects, invoices and figures are invented. The construction market is labelled synthetic.</td><td>The merchant's own records, under a data-sharing agreement.</td></tr>
-              <tr><td>Agent schedules and event triggers</td><td><span class="tag demo">Shown, don't fire</span> You can set them, but they run only on a server.</td><td>Run every minute in the server process, as a named team member.</td></tr>
-              <tr><td>AI wording</td><td><span class="tag needs">Off</span> Answers are worked out by fixed rules. No AI provider is called.</td><td>Optional, and needs an approved provider and key. Every sentence is checked against the cited facts.</td></tr>
-              <tr><td>Companies House and website checks</td><td><span class="tag needs">Not connected</span> They're built and tested, but not called from the demo.</td><td>Need the owner's approval for network collection and a Companies House key.</td></tr>
-              <tr><td>ERP, messages and phone calls</td><td><span class="tag demo">Simulated</span> The ERP is simulated, messages are recorded as "not sent (demo)", and Lee answers typed calls.</td><td>Connected to the merchant's own systems, WhatsApp and email, and a phone number.</td></tr>
+              <tr><td class="part">The Brain, agents, missions, Action Centre, Lead Intelligence, all modules</td><td data-label="In this demonstration:"><span class="tag live">Real code</span> running in your browser on a fictional merchant's database. Your changes stay in this browser.</td><td data-label="In production:">The same code on a hosted server with PostgreSQL, run per merchant with each merchant's data kept separate.</td></tr>
+              <tr><td class="part">Data</td><td data-label="In this demonstration:"><span class="tag demo">Fictional</span> Kingfield Builders Merchants, its customers, prospects, invoices and figures are invented. The construction market is labelled synthetic.</td><td data-label="In production:">The merchant's own records, under a data-sharing agreement.</td></tr>
+              <tr><td class="part">Agent schedules and event triggers</td><td data-label="In this demonstration:"><span class="tag demo">Shown, don't fire</span> You can set them, but they run only on a server.</td><td data-label="In production:">Run every minute in the server process, as a named team member.</td></tr>
+              <tr><td class="part">AI wording</td><td data-label="In this demonstration:"><span class="tag needs">Off</span> Answers are worked out by fixed rules. No AI provider is called.</td><td data-label="In production:">Optional, and needs an approved provider and key. Every sentence is checked against the cited facts.</td></tr>
+              <tr><td class="part">Companies House and website checks</td><td data-label="In this demonstration:"><span class="tag needs">Not connected</span> They're built and tested, but not called from the demo.</td><td data-label="In production:">Need the owner's approval for network collection and a Companies House key.</td></tr>
+              <tr><td class="part">ERP, messages and phone calls</td><td data-label="In this demonstration:"><span class="tag demo">Simulated</span> The ERP is simulated, messages are recorded as "not sent (demo)", and Lee answers typed calls.</td><td data-label="In production:">Connected to the merchant's own systems, WhatsApp and email, and a phone number.</td></tr>
             </tbody>
           </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="status" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Where Yardline is today</span>
+          <h2 id="status-title">What's finished, what's being finished, and what comes before the first paying merchant.</h2>
+          <p>No merchant uses the Yardline platform yet, so there are no customer results to show: every figure in the demonstration is fictional.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="honest stack" data-status>
+            <thead><tr><th scope="col">Part</th><th scope="col">Status</th><th scope="col">What that means</th></tr></thead>
+            <tbody>
+              <tr><td class="part">Lee, the AI receptionist</td><td><span class="tag live">Working demonstration</span></td><td>Talk to him in the voice demonstration. Not yet answering a merchant's own phone number.</td></tr>
+              <tr><td class="part">Brain, eight agents, missions, daily briefing, Action Centre</td><td><span class="tag live">Working demonstration</span></td><td>Running in this demonstration on a fictional merchant, and tested on test data.</td></tr>
+              <tr><td class="part">Customer, quotation, margin, stock, supplier and branch intelligence</td><td><span class="tag live">Working demonstration</span></td><td>Works from a merchant's own invoices and records; shown here on fictional ones.</td></tr>
+              <tr><td class="part">Trade sales agent, job estimating, quotations</td><td><span class="tag live">Working demonstration</span></td><td>Live stock, prices and orders need the merchant's system connected.</td></tr>
+              <tr><td class="part">Lead and market intelligence</td><td><span class="tag live">Working demonstration</span></td><td>The market shown is synthetic. Collecting real public data needs approval.</td></tr>
+              <tr><td class="part">Data separation, two-step sign-in, audit, monitoring, backups</td><td><span class="tag built">Implemented and tested</span></td><td>Tested automatically; an independent security test is still to be done.</td></tr>
+              <tr><td class="part">Sign-up, set-up, subscriptions and suspension</td><td><span class="tag built">Implemented and tested</span></td><td>Tested with a simulated payment provider only.</td></tr>
+              <tr><td class="part">Hosted Yardline server</td><td><span class="tag dev">In development</span></td><td>A private test site with fictional data is the next step. Nothing is hosted yet.</td></tr>
+              <tr><td class="part">Connection to a merchant's own system</td><td><span class="tag needs">Needs integration</span></td><td>Needs a pilot merchant and access from their system's supplier.</td></tr>
+              <tr><td class="part">Taking payments</td><td><span class="tag needs">Needs approval</span></td><td>Needs a payment account and approval to switch it on.</td></tr>
+              <tr><td class="part">Reading photos and sketches of jobs</td><td><span class="tag planned">Planned</span></td><td>Not built. Calculations will stay fixed and checkable.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cards two" style="margin-top: 22px;" data-before-first-merchant>
+          <div class="card"><h3>Before the first paying merchant</h3><p>A hosted server with scheduled, off-site backups and monitoring. A pilot merchant with a signed agreement and their data. A connection to their system, tested against the real thing. A payment account. The legal documents reviewed by a solicitor. An independent security test, and virus scanning of uploaded files.</p></div>
+          <div class="card"><h3>What a demonstration can and can't show</h3><p>It shows the real software working: questions answered from records, agents finding work, people approving it. It can't show results for a real merchant, because there aren't any yet. Those come from a pilot.</p></div>
         </div>
       </div>
     </section>
